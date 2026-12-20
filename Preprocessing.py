@@ -9,7 +9,6 @@ print(df.columns)
 
 print(df.info())
 print(df.duplicated().sum())
-
 le = LabelEncoder()
 df["Stress_Level"] = le.fit_transform(df["Stress_Level"])
 
@@ -21,7 +20,6 @@ X_train, X_test, Y_train, Y_test = train_test_split(
 )
 
 sc=MinMaxScaler()
-
 X_train=sc.fit_transform(X_train)
 X_test=sc.transform(X_test)
 
